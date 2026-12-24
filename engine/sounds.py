@@ -6,6 +6,8 @@ import numpy as np
 
 RATE = 44100
 LIB = os.path.join(os.path.expanduser("~"), ".claude", "skills", "townlife-video", "assets", "sounds")
+if not os.path.isdir(os.path.join(LIB, "voice")) and os.path.exists(os.path.join(LIB, "voice.zip")):   # the 66 crowd clips ship as one file
+    import zipfile; zipfile.ZipFile(os.path.join(LIB, "voice.zip")).extractall(LIB)
 TAU = 2 * np.pi
 
 
