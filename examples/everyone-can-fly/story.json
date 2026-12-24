@@ -1,0 +1,198 @@
+{
+  "title": "In This Town, Everyone Can Fly... Except Me",
+  "output": "townlife_everyone_can_fly",
+  "voice": "en-US-BrianNeural",
+  "rate": "+8%",
+  "lines": [
+    "In this town, everyone can fly... except me.",
+    "Nobody here uses doors. Every front door is on the roof.",
+    "Getting to school? Everyone flies. I take the ladder. Forty floors.",
+    "Basketball here is not fair. At all.",
+    "My birthday party was on a cloud. I watched from the ground.",
+    "So I built my own wings. They lasted two seconds.",
+    "Then the biggest storm ever hit. The wind was so strong, nobody could fly.",
+    "Everyone was getting blown away... except me. I grabbed the rope and pulled them all down.",
+    "Now they call me the Anchor. Best nickname ever.",
+    "But last night... I woke up floating. Part 2?"
+  ],
+  "chunks": [
+    [
+      "In this town,",
+      "everyone can fly...",
+      "except me."
+    ],
+    [
+      "Nobody here",
+      "uses doors.",
+      "Every front door",
+      "is on the roof."
+    ],
+    [
+      "Getting to school?",
+      "Everyone flies.",
+      "I take the ladder.",
+      "Forty floors."
+    ],
+    [
+      "Basketball here",
+      "is not fair.",
+      "At all."
+    ],
+    [
+      "My birthday party",
+      "was on a cloud.",
+      "I watched",
+      "from the ground."
+    ],
+    [
+      "So I built",
+      "my own wings.",
+      "They lasted",
+      "two seconds."
+    ],
+    [
+      "Then the biggest storm",
+      "ever hit.",
+      "The wind was so strong,",
+      "nobody could fly."
+    ],
+    [
+      "Everyone was getting",
+      "blown away...",
+      "except me.",
+      "I grabbed the rope",
+      "and pulled them all down."
+    ],
+    [
+      "Now they call me",
+      "the Anchor.",
+      "Best nickname ever."
+    ],
+    [
+      "But last night...",
+      "I woke up",
+      "floating.",
+      "Part 2?"
+    ]
+  ],
+  "highlights": [
+    "except me",
+    "can fly",
+    "roof",
+    "ladder",
+    "Forty floors",
+    "At all",
+    "cloud",
+    "two seconds",
+    "storm",
+    "nobody could fly",
+    "the rope",
+    "the Anchor",
+    "floating",
+    "Part 2?"
+  ],
+  "sfx": [
+    [
+      0,
+      0.05,
+      "whoosh"
+    ],
+    [
+      0,
+      0.8,
+      "boom"
+    ],
+    [
+      1,
+      0.85,
+      "scratch"
+    ],
+    [
+      2,
+      0.35,
+      "whoosh"
+    ],
+    [
+      2,
+      0.88,
+      "boing"
+    ],
+    [
+      3,
+      0.5,
+      "whoosh"
+    ],
+    [
+      3,
+      0.72,
+      "boom"
+    ],
+    [
+      5,
+      0.42,
+      "whoosh"
+    ],
+    [
+      5,
+      0.62,
+      "thud"
+    ],
+    [
+      6,
+      0.08,
+      "thunder"
+    ],
+    [
+      6,
+      0.35,
+      "wind"
+    ],
+    [
+      7,
+      0.15,
+      "thunder"
+    ],
+    [
+      7,
+      0.55,
+      "wind"
+    ],
+    [
+      8,
+      0.1,
+      "cheer"
+    ],
+    [
+      8,
+      0.45,
+      "sparkle"
+    ],
+    [
+      9,
+      0.45,
+      "sparkle"
+    ],
+    [
+      9,
+      0.8,
+      "boom"
+    ]
+  ],
+  "music": {
+    "style": "chiptune",
+    "moods": [
+      "fun",
+      "fun",
+      "fun",
+      "fun",
+      "sad",
+      "fun",
+      "storm",
+      "storm",
+      "hero",
+      "mystery"
+    ],
+    "cut": 0.75
+  },
+  "minDur": 4.2
+}
