@@ -1,0 +1,400 @@
+{
+ "title": "In this town, everyone has a volcano on their head",
+ "output": "townlife_volcano_heads",
+ "lines": [
+  "In this town, everyone has a volcano on their head. It erupts when you're angry.",
+  "The mailman stepped on a toy brick.",
+  "Our teacher read my homework.",
+  "And when someone is about to blow, the whole town shouts one word.",
+  "HUSS! HUSS! HUSS! HUSS! HUSS! HUSS!",
+  "It means, let it out!",
+  "I'm Blaze. I'm twelve. And my volcano never erupted. Not once.",
+  "It's so cold, it has snow on top.",
+  "Rex broke my bike. I said, I'm fine.",
+  "My little sister ate my whole birthday cake. I'm fine.",
+  "But every night, my volcano dripped a little water. Weird.",
+  "And every Sunday, I still set the table for four. There are three of us.",
+  "Then today, Rex pulled the old whistle off my neck.",
+  "Ew. What is this trash?",
+  "And he threw it in the lava river.",
+  "The ground started to shake. My snow melted.",
+  "HUSS! HUSS! HUSS! HUSS! HUSS! HUSS!",
+  "I am NOT fine!",
+  "And I finally erupted. But it wasn't lava. It was water.",
+  "I was never angry. I was sad.",
+  "That whistle was my grandpa's. So was the fourth plate.",
+  "And the word HUSS? Grandpa invented it. He always shouted it first.",
+  "My water turned the whole lava river to stone. And there it was.",
+  "I'm sorry. I didn't know.",
+  "Now a flower grows on my volcano.",
+  "And when someone is about to blow, I blow the whistle first.",
+  "HUSS! HUSS! HUSS! HUSS! HUSS! HUSS!"
+ ],
+ "speakers": [
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "huss",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "bully",
+  "ME",
+  "ME",
+  "huss",
+  [
+   "en-US-BrianNeural",
+   "+8%",
+   "+45Hz"
+  ],
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "bully",
+  "ME",
+  "ME",
+  "huss"
+ ],
+ "ambience": [
+  "street",
+  "street",
+  "class",
+  "crowd",
+  "crowd",
+  "crowd",
+  "street",
+  "street+wind",
+  "street",
+  "home",
+  "night",
+  "home",
+  "street",
+  "street",
+  "street",
+  "tense",
+  "tense",
+  "tense",
+  "none",
+  "rain",
+  "home",
+  "magic",
+  "outdoor",
+  "outdoor",
+  "park",
+  "crowd",
+  "crowd"
+ ],
+ "chantBeat": 0.6,
+ "chantAngry": true,
+ "captions": "word",
+ "captionStyle": "small",
+ "look": "bright",
+ "minDur": 1.7,
+ "lead": 0.08,
+ "tail": 0.22,
+ "endHold": 2.0,
+ "highlights": [
+  "HUSS!",
+  "volcano",
+  "fine.",
+  "NOT",
+  "water.",
+  "sad.",
+  "grandpa's.",
+  "HUSS?",
+  "first."
+ ],
+ "sfx": [
+  [
+   0,
+   0.05,
+   "whoosh"
+  ],
+  [
+   0,
+   0.72,
+   "eruption",
+   {
+    "gain": 0.7
+   }
+  ],
+  [
+   1,
+   0.45,
+   "click"
+  ],
+  [
+   1,
+   0.62,
+   "eruption"
+  ],
+  [
+   2,
+   0.3,
+   "paper"
+  ],
+  [
+   2,
+   0.62,
+   "eruption"
+  ],
+  [
+   3,
+   0.35,
+   "rumble"
+  ],
+  [
+   4,
+   0.86,
+   "eruption",
+   {
+    "gain": 0.8
+   }
+  ],
+  [
+   5,
+   0.45,
+   "cheer",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   6,
+   0.62,
+   "wind"
+  ],
+  [
+   6,
+   0.88,
+   "awkward",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   7,
+   0.6,
+   "sparkle"
+  ],
+  [
+   8,
+   0.12,
+   "crash"
+  ],
+  [
+   8,
+   0.8,
+   "ding",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   9,
+   0.3,
+   "eat"
+  ],
+  [
+   9,
+   0.85,
+   "rimshot",
+   {
+    "gain": 0.8
+   }
+  ],
+  [
+   10,
+   0.3,
+   "bubble",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   10,
+   0.62,
+   "bubble",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   11,
+   0.25,
+   "click"
+  ],
+  [
+   11,
+   0.45,
+   "click"
+  ],
+  [
+   11,
+   0.8,
+   "heartbeat",
+   {
+    "gain": 0.7
+   }
+  ],
+  [
+   12,
+   0.5,
+   "swish"
+  ],
+  [
+   12,
+   0.75,
+   "gasp",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   14,
+   0.35,
+   "whoosh"
+  ],
+  [
+   14,
+   0.8,
+   "sizzle"
+  ],
+  [
+   15,
+   0.05,
+   "rumble"
+  ],
+  [
+   15,
+   0.6,
+   "bubble"
+  ],
+  [
+   15,
+   0.3,
+   "heartbeat"
+  ],
+  [
+   17,
+   0.05,
+   "riser"
+  ],
+  [
+   18,
+   0.02,
+   "eruption"
+  ],
+  [
+   18,
+   0.42,
+   "gasp"
+  ],
+  [
+   18,
+   0.55,
+   "splash"
+  ],
+  [
+   19,
+   0.55,
+   "heartbeat",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   20,
+   0.55,
+   "chime",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   21,
+   0.02,
+   "whistle",
+   {
+    "gain": 0.45
+   }
+  ],
+  [
+   21,
+   0.75,
+   "cheer",
+   {
+    "gain": 0.4
+   }
+  ],
+  [
+   22,
+   0.1,
+   "sizzle"
+  ],
+  [
+   22,
+   0.72,
+   "sparkle"
+  ],
+  [
+   23,
+   0.1,
+   "footsteps",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   24,
+   0.35,
+   "pop"
+  ],
+  [
+   24,
+   0.5,
+   "sparkle"
+  ],
+  [
+   25,
+   0.12,
+   "rumble",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   25,
+   0.82,
+   "whistle",
+   {
+    "gain": 0.8
+   }
+  ],
+  [
+   26,
+   0.42,
+   "eruption",
+   {
+    "gain": 0.7
+   }
+  ],
+  [
+   26,
+   0.8,
+   "chime"
+  ]
+ ],
+ "music": {
+  "style": "nostalgic",
+  "volume": 0.9
+ }
+}
