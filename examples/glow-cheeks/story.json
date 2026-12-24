@@ -1,0 +1,33 @@
+{
+ "title": "In This Town, Your Cheeks Glow When Someone Thinks of You",
+ "output": "townlife_glow_cheeks",
+ "look": "bright", "captions": "word", "captionStyle": "small",
+ "voice": "en-US-BrianNeural", "rate": "+20%", "pitch": "+35Hz",
+ "minDur": 1.7, "lead": 0.08, "tail": 0.22, "endHold": 1.6,
+ "lines": [
+  "In this town, your cheeks glow pink when someone is thinking about you.",
+  "On Valentine's Day, the whole school looks like a strawberry.",
+  "The mayor glows all election season. It's mostly people complaining.",
+  "I'm Noah. My cheeks glow every night at exactly nine o'clock. For one minute.",
+  "Every single night. Even when I'm asleep, my pillow turns pink.",
+  "My friends think it's a secret crush.",
+  "I thought so too. I tested every kid in my class. Nothing.",
+  "When I asked my mom, she just smiled.",
+  "My dad works on a ship, far away. I see him twice a year.",
+  "He calls on Sundays. Sometimes.",
+  "Last summer, he came home early. Surprise.",
+  "That night, at nine o'clock, I was sitting right next to him.",
+  "My cheeks started glowing.",
+  "And I saw his phone. An alarm. Nine PM. Think of Noah.",
+  "Every night. For six years.",
+  "He looked embarrassed. Like I caught him.",
+  "I didn't say anything. I just hugged him.",
+  "Now he's back on the ship.",
+  "And every night at nine, I set my own alarm. Think of Dad.",
+  "Somewhere in the ocean, a sailor's cheeks glow pink.",
+  "His crew thinks it's a secret crush."
+ ],
+ "highlights": ["glow pink", "thinking about you", "strawberry", "complaining", "nine o'clock", "pillow", "secret crush", "Nothing", "smiled", "ship", "twice a year", "Sometimes", "Surprise", "glowing", "Think of Noah", "six years", "caught", "hugged", "Think of Dad", "sailor's cheeks"],
+ "sfx": [[0, 0.5, "sparkle"], [1, 0.5, "cheer"], [3, 0.7, "sparkle"], [10, 0.4, "pop"], [12, 0.4, "sparkle"], [13, 0.5, "pop"], [18, 0.6, "pop"], [19, 0.5, "sparkle"]],
+ "music": { "style": "nostalgic", "volume": 0.9 }
+}
