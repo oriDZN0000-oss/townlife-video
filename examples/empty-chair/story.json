@@ -1,0 +1,364 @@
+{
+ "title": "In this town, when you're lonely, an empty chair follows you",
+ "output": "townlife_empty_chair",
+ "lines": [
+  "In this town, when you're lonely, an empty chair follows you.",
+  "The mailman uses his for packages.",
+  "The principal has four. He says they're for meetings.",
+  "But if somebody sits in your chair, it disappears.",
+  "I'm Liam. I'm twelve. I just moved here. And this is my chair.",
+  "It follows me to school.",
+  "It even waits outside the bathroom.",
+  "Then there's Toby. The funniest kid in school. No chair. Ever.",
+  "Hey Liam! Is your chair single?",
+  "Everybody laughed. Even me.",
+  "But Toby always walks home alone. And he always looks behind him. Twice.",
+  "Nobody has ever been inside his house.",
+  "One day, he forgot his backpack. So I brought it to him.",
+  "I knocked. And the door just opened.",
+  "Chairs.",
+  "Hundreds of them. All the way up to the ceiling.",
+  "Please don't tell anyone.",
+  "That's why he looks behind him. He's checking that none of them got out.",
+  "And that's why he's always joking. When everyone's laughing, nobody asks if you're okay.",
+  "I didn't know what to say. So I sat down.",
+  "And I fell right on the floor.",
+  "Toby laughed. For real, this time.",
+  "Then he looked at my chair. And he sat down too.",
+  "The next day, I brought the whole class.",
+  "TOWN! TOWN! TOWN!",
+  "So now, when I see somebody with an empty chair...",
+  "I sit down."
+ ],
+ "speakers": [
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "bff",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "bff",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "chant",
+  "ME",
+  "ME"
+ ],
+ "ambience": [
+  "street",
+  "street",
+  "class",
+  "street",
+  "street",
+  "street",
+  "hallway",
+  "class",
+  "class",
+  "class",
+  "street",
+  "street",
+  "street",
+  "street",
+  "none",
+  "attic",
+  "attic",
+  "street",
+  "class",
+  "attic",
+  "attic",
+  "attic",
+  "attic",
+  "attic",
+  "crowd",
+  "street",
+  "street"
+ ],
+ "chantBeat": 0.6,
+ "captions": "word",
+ "captionStyle": "small",
+ "look": "bright",
+ "minDur": 1.7,
+ "lead": 0.08,
+ "tail": 0.22,
+ "endHold": 2.0,
+ "highlights": [
+  "empty chair",
+  "four.",
+  "disappears.",
+  "single?",
+  "Twice.",
+  "Chairs.",
+  "Hundreds",
+  "sat down",
+  "For real,",
+  "TOWN!",
+  "sit down."
+ ],
+ "sfx": [
+  [
+   0,
+   0.02,
+   "scoot"
+  ],
+  [
+   0,
+   0.55,
+   "pop"
+  ],
+  [
+   0,
+   0.68,
+   "scoot"
+  ],
+  [
+   1,
+   0.6,
+   "thud"
+  ],
+  [
+   2,
+   0.75,
+   "rimshot"
+  ],
+  [
+   3,
+   0.67,
+   "poof"
+  ],
+  [
+   4,
+   0.62,
+   "scoot"
+  ],
+  [
+   4,
+   0.8,
+   "boing"
+  ],
+  [
+   5,
+   0.05,
+   "run"
+  ],
+  [
+   5,
+   0.45,
+   "scoot"
+  ],
+  [
+   6,
+   0.36,
+   "door"
+  ],
+  [
+   6,
+   0.72,
+   "awkward"
+  ],
+  [
+   7,
+   0.75,
+   "ding"
+  ],
+  [
+   8,
+   0.92,
+   "rimshot"
+  ],
+  [
+   9,
+   0.0,
+   "laugh"
+  ],
+  [
+   10,
+   0.1,
+   "footsteps"
+  ],
+  [
+   10,
+   0.56,
+   "swish"
+  ],
+  [
+   10,
+   0.84,
+   "swish"
+  ],
+  [
+   11,
+   0.45,
+   "creak"
+  ],
+  [
+   12,
+   0.1,
+   "footsteps"
+  ],
+  [
+   13,
+   0.02,
+   "knock"
+  ],
+  [
+   13,
+   0.5,
+   "door"
+  ],
+  [
+   14,
+   0.05,
+   "boom"
+  ],
+  [
+   15,
+   0.4,
+   "riser"
+  ],
+  [
+   16,
+   0.05,
+   "heartbeat"
+  ],
+  [
+   17,
+   0.64,
+   "scoot"
+  ],
+  [
+   17,
+   0.75,
+   "boing"
+  ],
+  [
+   18,
+   0.02,
+   "laugh",
+   {
+    "gain": 0.6
+   }
+  ],
+  [
+   18,
+   0.6,
+   "heartbeat"
+  ],
+  [
+   19,
+   0.8,
+   "creak"
+  ],
+  [
+   20,
+   0.13,
+   "poof"
+  ],
+  [
+   20,
+   0.31,
+   "thud"
+  ],
+  [
+   21,
+   0.1,
+   "giggle"
+  ],
+  [
+   21,
+   0.6,
+   "chime"
+  ],
+  [
+   22,
+   0.83,
+   "poof"
+  ],
+  [
+   22,
+   0.92,
+   "thud"
+  ],
+  [
+   23,
+   0.0,
+   "run"
+  ],
+  [
+   23,
+   0.5,
+   "aww"
+  ],
+  [
+   24,
+   0.05,
+   "poof"
+  ],
+  [
+   24,
+   0.25,
+   "poof"
+  ],
+  [
+   24,
+   0.45,
+   "poof"
+  ],
+  [
+   24,
+   0.6,
+   "cheer"
+  ],
+  [
+   25,
+   0.2,
+   "footsteps"
+  ],
+  [
+   26,
+   0.02,
+   "creak",
+   {
+    "gain": 0.5
+   }
+  ],
+  [
+   26,
+   0.22,
+   "chime"
+  ],
+  [
+   26,
+   0.608,
+   "poof"
+  ],
+  [
+   26,
+   0.648,
+   "thud"
+  ],
+  [
+   26,
+   0.72,
+   "giggle"
+  ]
+ ],
+ "music": {
+  "style": "nostalgic",
+  "volume": 0.9
+ }
+}
