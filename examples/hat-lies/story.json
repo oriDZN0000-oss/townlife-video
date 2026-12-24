@@ -1,0 +1,196 @@
+{
+ "title": "In This Town, Every Lie Makes Your Hat Grow",
+ "output": "townlife_hat_lies",
+ "look": "bright",
+ "captions": "word",
+ "captionStyle": "small",
+ "voice": "en-US-RogerNeural",
+ "rate": "+25%",
+ "minDur": 1.7,
+ "lines": [
+  "In this town, every time you tell a lie, your hat grows.",
+  "Tell the truth, and it shrinks right back.",
+  "Mr. Dave told his wife he loves her meatloaf.",
+  "The mayor promised the potholes would be fixed by Friday.",
+  "Now his hat doesn't fit through the door of City Hall.",
+  "And every kid who says the dog ate their homework gets a tall hat for a week.",
+  "I'm Leo. I'm twelve. And my hat has never grown. Not once.",
+  "Everyone calls me the most honest kid in town.",
+  "Which is great. Until you need to keep a secret.",
+  "Saturday is Grandma Rose's eightieth birthday.",
+  "And the whole town is planning a surprise party.",
+  "My only job? Keep her busy, and never let her find out.",
+  "Friday morning, Grandma looked at me over her glasses.",
+  "Leo, why is everyone acting so weird?",
+  "I panicked. And I said, I don't know.",
+  "Pop. My hat shot up a whole foot.",
+  "Grandma squinted. Leo, is your hat taller?",
+  "No, I said. Pop. Another foot.",
+  "I ran out of the house before it hit the ceiling.",
+  "All day, I kept lying. I'm just going to the library.",
+  "That's not a cake. Those balloons? Never seen them.",
+  "By Saturday, my hat was taller than the bakery.",
+  "Kids took selfies. The mayor gave me a thumbs up.",
+  "At six o'clock, I walked Grandma to the park.",
+  "Leo, what's behind that giant hat?",
+  "I stepped aside.",
+  "Surprise!",
+  "The whole town was there. Balloons, music, and a cake shaped like her garden.",
+  "Grandma cried. Then she laughed. Then she hugged me.",
+  "You lied to me all week, didn't you? Yes, I said. And my hat finally shrank back.",
+  "Grandma, did you already know about the party?",
+  "She just smiled. Leo, I had no idea.",
+  "Pop. Best birthday ever."
+ ],
+ "highlights": [
+  "lie",
+  "hat grows",
+  "never grown",
+  "secret",
+  "surprise party",
+  "Pop",
+  "Surprise",
+  "no idea",
+  "taller",
+  "shrank"
+ ],
+ "sfx": [
+  [
+   0,
+   0.75,
+   "pop"
+  ],
+  [
+   2,
+   0.8,
+   "pop"
+  ],
+  [
+   3,
+   0.85,
+   "pop"
+  ],
+  [
+   4,
+   0.5,
+   "thud"
+  ],
+  [
+   5,
+   0.7,
+   "pop"
+  ],
+  [
+   8,
+   0.7,
+   "scratch"
+  ],
+  [
+   14,
+   0.85,
+   "pop"
+  ],
+  [
+   17,
+   0.35,
+   "pop"
+  ],
+  [
+   18,
+   0.4,
+   "whoosh"
+  ],
+  [
+   19,
+   0.55,
+   "pop"
+  ],
+  [
+   20,
+   0.3,
+   "pop"
+  ],
+  [
+   20,
+   0.75,
+   "pop"
+  ],
+  [
+   21,
+   0.4,
+   "boing"
+  ],
+  [
+   22,
+   0.3,
+   "shutter"
+  ],
+  [
+   26,
+   0.05,
+   "cheer"
+  ],
+  [
+   26,
+   0.1,
+   "pop"
+  ],
+  [
+   29,
+   0.85,
+   "whoosh"
+  ],
+  [
+   32,
+   0.08,
+   "pop"
+  ],
+  [
+   32,
+   0.4,
+   "sparkle"
+  ]
+ ],
+ "music": {
+  "style": "nostalgic",
+  "volume": 0.9,
+  "moods": [
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "silent",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad",
+   "sad"
+  ]
+ },
+ "lead": 0.08,
+ "tail": 0.22,
+ "endHold": 1.6
+}
