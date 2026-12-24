@@ -1,0 +1,9 @@
+{
+  "name": "townlife-render",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "puppeteer-core": "^24.0.0",
+    "three": "0.170.0"
+  }
+}

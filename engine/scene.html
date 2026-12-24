@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; width: 540px; height: 960px; overflow: hidden; background: #000; }
+  #stage { position: absolute; inset: 0; overflow: hidden; background: #000; }
+  #stage.photo { background: #6b4a33; }
+  #c { position: absolute; left: 0; top: 0; width: 540px; height: 960px; transform-origin: 50% 45%; }
+  #stage.photo #c { box-shadow: 0 0 0 16px #fff, 0 20px 40px 16px rgba(0,0,0,.5); }
+  #tint, #flash { position: absolute; inset: 0; pointer-events: none; }
+  #flash { background: #fff; opacity: 0; }
+  #vig { position: absolute; inset: 0; pointer-events: none;
+         background: radial-gradient(ellipse at center, rgba(0,0,0,0) 60%, rgba(0,0,0,.28) 100%); }
+  #sub { position: absolute; left: 20px; right: 20px; top: 770px; text-align: center;
+         font-family: "Arial Black", "Arial", sans-serif; font-weight: 900; font-size: 40px; line-height: 1.12;
+         color: #fff; letter-spacing: .5px; -webkit-text-stroke: 7px #000; paint-order: stroke fill;
+         text-shadow: 0 4px 0 rgba(0,0,0,.55); transform-origin: 50% 50%; }
+  #sub .hl { color: #ffe53b; }
+  /* word-by-word captions: one big word in the middle of the frame (TikTok story style) */
+  #sub.word { top: 585px; font-size: 56px; -webkit-text-stroke: 9px #000; letter-spacing: 0; }
+  /* 'small' word captions (default since 2026-12-08, as in the top "In this town" videos): a small bold white word
+     with a thin black outline, right at the middle of the frame */
+  #sub.word.small { top: 452px; font-family: "Arial Rounded MT Bold", "Arial Black", Arial, sans-serif; font-size: 31px;
+     -webkit-text-stroke: 6px #000; text-shadow: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div id="tint"></div>
+  <div id="vig"></div>
+  <div id="flash"></div>
+  <div id="sub"></div>
+</div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+  import { run } from './lib.js';
+  import { scenes } from './scenes.js';
+  run(scenes);
+</script>
+</body>
+</html>

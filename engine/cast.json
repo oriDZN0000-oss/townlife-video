@@ -1,0 +1,1359 @@
+{
+ "_about": "TownLife supporting cast. Every role is a base look plus 'vary' fields picked at random from a seed, so the same role looks different in every video. ME (the user's hero) is never part of this list. voice = edge-tts voice used when this role speaks a line (story.json speakers[]).",
+ "skins": [
+  "#f6c62a",
+  "#f6c62a",
+  "#f6d5bf",
+  "#eac0a0",
+  "#d9a47e",
+  "#c68e5a",
+  "#a86b3c",
+  "#8d5524",
+  "#6b4226"
+ ],
+ "hairColors": [
+  "#161210",
+  "#3b2a20",
+  "#5b3319",
+  "#8a4b22",
+  "#e8833a",
+  "#d9b25f",
+  "#f0d27a"
+ ],
+ "shirts": [
+  "#ff5a5f",
+  "#ffb400",
+  "#00a699",
+  "#7b61ff",
+  "#ff8c42",
+  "#2ec4b6",
+  "#e71d36",
+  "#3a86ff",
+  "#8338ec",
+  "#06d6a0",
+  "#f15bb5",
+  "#ffd166"
+ ],
+ "pants": [
+  "#2b2d42",
+  "#3a5a40",
+  "#6c584c",
+  "#1d3557",
+  "#495057",
+  "#9c6644",
+  "#264653",
+  "#7d5a92"
+ ],
+ "roles": {
+  "kid_girl": {
+   "label": "girl, 11-13 (classmate / crush / new girl)",
+   "age": [
+    11,
+    13
+   ],
+   "voice": [
+    "en-US-AnaNeural",
+    "+8%",
+    "+0Hz"
+   ],
+   "names": [
+    "Lily",
+    "Mia",
+    "Zoe",
+    "Ava",
+    "Chloe",
+    "Ruby",
+    "Nora",
+    "Ellie",
+    "Maya",
+    "Iris",
+    "Hazel",
+    "Luna"
+   ],
+   "look": {
+    "hair": [
+     "long",
+     "bun",
+     "puff",
+     "curly",
+     "ponytail",
+     "bob"
+    ],
+    "blush": [
+     true
+    ],
+    "sleeve": [
+     "short",
+     "long"
+    ],
+    "bowler": [
+     null,
+     null,
+     "@shirt"
+    ],
+    "bag": [
+     null,
+     "@shirt"
+    ],
+    "lashes": [
+     true
+    ]
+   }
+  },
+  "kid_boy": {
+   "label": "boy, 11-13 (classmate / rival / new kid)",
+   "age": [
+    11,
+    13
+   ],
+   "voice": [
+    "en-US-BrianNeural",
+    "+18%",
+    "+60Hz"
+   ],
+   "names": [
+    "Leo",
+    "Max",
+    "Sam",
+    "Noah",
+    "Ethan",
+    "Finn",
+    "Owen",
+    "Jake",
+    "Theo",
+    "Kai",
+    "Milo",
+    "Ben"
+   ],
+   "look": {
+    "hair": [
+     "short",
+     "messy",
+     "spiky",
+     "curly",
+     "side"
+    ],
+    "sleeve": [
+     "short",
+     "long"
+    ],
+    "shorts": [
+     false,
+     false,
+     true
+    ],
+    "cap": [
+     null,
+     null,
+     "@shirt"
+    ]
+   }
+  },
+  "little_sis": {
+   "label": "little sister, 6-8",
+   "age": [
+    6,
+    8
+   ],
+   "voice": [
+    "en-US-AnaNeural",
+    "+12%",
+    "+25Hz"
+   ],
+   "names": [
+    "Lily",
+    "Rosie",
+    "Poppy",
+    "Daisy",
+    "Bella",
+    "Millie"
+   ],
+   "scale": 0.82,
+   "look": {
+    "hair": [
+     "ponytail",
+     "bob",
+     "puff",
+     "curly"
+    ],
+    "blush": [
+     true
+    ],
+    "shirt": [
+     "#f15bb5",
+     "#ffd166",
+     "#c8f0d8",
+     "#cfe3ff"
+    ],
+    "sleeve": [
+     "short"
+    ],
+    "lashes": [
+     true
+    ]
+   }
+  },
+  "little_bro": {
+   "label": "little brother, 6-8",
+   "age": [
+    6,
+    8
+   ],
+   "voice": [
+    "en-US-AnaNeural",
+    "+10%",
+    "-20Hz"
+   ],
+   "names": [
+    "Tommy",
+    "Ollie",
+    "Benny",
+    "Charlie",
+    "Toby",
+    "Sammy"
+   ],
+   "scale": 0.82,
+   "look": {
+    "hair": [
+     "messy",
+     "spiky",
+     "curly",
+     "short"
+    ],
+    "freckles": [
+     true,
+     false
+    ],
+    "sleeve": [
+     "short"
+    ],
+    "shorts": [
+     true
+    ]
+   }
+  },
+  "bff": {
+   "label": "best friend, same age",
+   "age": [
+    11,
+    13
+   ],
+   "voice": [
+    "en-US-AndrewNeural",
+    "+15%",
+    "+55Hz"
+   ],
+   "names": [
+    "Jay",
+    "Marcus",
+    "Dev",
+    "Rico",
+    "Tyler",
+    "Omar",
+    "Zack"
+   ],
+   "look": {
+    "hair": [
+     "puff",
+     "short",
+     "messy",
+     "spiky"
+    ],
+    "sleeve": [
+     "short"
+    ],
+    "cap": [
+     "@shirt",
+     null
+    ],
+    "shoes": [
+     "#e53935",
+     "#3a86ff",
+     "#ffffff"
+    ]
+   }
+  },
+  "bully": {
+   "label": "bully / mean kid",
+   "age": [
+    12,
+    14
+   ],
+   "voice": [
+    "en-US-SteffanNeural",
+    "+12%",
+    "+30Hz"
+   ],
+   "names": [
+    "Brad",
+    "Rex",
+    "Dylan",
+    "Kyle",
+    "Vince"
+   ],
+   "look": {
+    "hair": [
+     "spiky",
+     "messy",
+     "short"
+    ],
+    "shirt": [
+     "#e71d36",
+     "#2b2d42",
+     "#151515"
+    ],
+    "sleeve": [
+     "short"
+    ],
+    "cap": [
+     null,
+     "#151515"
+    ]
+   }
+  },
+  "nerd": {
+   "label": "smart kid with glasses",
+   "age": [
+    11,
+    13
+   ],
+   "voice": [
+    "en-US-BrianNeural",
+    "+10%",
+    "+70Hz"
+   ],
+   "names": [
+    "Arthur",
+    "Nate",
+    "Felix",
+    "Priya",
+    "Ivy",
+    "Oscar"
+   ],
+   "look": {
+    "hair": [
+     "side",
+     "short",
+     "curly"
+    ],
+    "glasses": [
+     "#222"
+    ],
+    "shirt": [
+     "#cfe3ff",
+     "#c8f0d8",
+     "#fff1b8"
+    ],
+    "bag": [
+     "#3a5a40",
+     "#1d3557"
+    ]
+   }
+  },
+  "rich_kid": {
+   "label": "rich, show-off kid",
+   "age": [
+    11,
+    13
+   ],
+   "voice": [
+    "en-GB-RyanNeural",
+    "+10%",
+    "+40Hz"
+   ],
+   "names": [
+    "Chase",
+    "Preston",
+    "Bianca",
+    "Sloane",
+    "Royce"
+   ],
+   "look": {
+    "hair": [
+     "side",
+     "short"
+    ],
+    "shirt": [
+     "#ffffff",
+     "#ffd166"
+    ],
+    "collar": [
+     true
+    ],
+    "belt": [
+     "#7d4e35"
+    ],
+    "glasses": [
+     null,
+     "#111"
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "gamer": {
+   "label": "gamer kid in a hoodie",
+   "age": [
+    12,
+    14
+   ],
+   "voice": [
+    "en-US-AndrewNeural",
+    "+20%",
+    "+40Hz"
+   ],
+   "names": [
+    "Pixel",
+    "Ryan",
+    "Eli",
+    "Jax",
+    "Nico"
+   ],
+   "look": {
+    "hair": [
+     "messy",
+     "spiky",
+     "short"
+    ],
+    "hoodie": [
+     true
+    ],
+    "hoodUp": [
+     false,
+     true
+    ],
+    "strings": [
+     "#ffffff"
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "teen_girl": {
+   "label": "older sister / babysitter, 16",
+   "age": [
+    15,
+    17
+   ],
+   "voice": [
+    "en-US-JennyNeural",
+    "+10%",
+    "+15Hz"
+   ],
+   "names": [
+    "Sophie",
+    "Jess",
+    "Kayla",
+    "Amber",
+    "Tara"
+   ],
+   "look": {
+    "hair": [
+     "long",
+     "ponytail",
+     "bob",
+     "bun"
+    ],
+    "blush": [
+     true
+    ],
+    "bag": [
+     null,
+     "@shirt"
+    ],
+    "lashes": [
+     true
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "mom": {
+   "label": "mom",
+   "age": [
+    36,
+    44
+   ],
+   "voice": [
+    "en-US-JennyNeural",
+    "+5%",
+    "+0Hz"
+   ],
+   "names": [
+    "Mom"
+   ],
+   "look": {
+    "hair": [
+     "long",
+     "bun",
+     "bob",
+     "ponytail"
+    ],
+    "blush": [
+     true
+    ],
+    "pants": [
+     "#2b2d42",
+     "#1d3557"
+    ],
+    "lashes": [
+     true
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "dad": {
+   "label": "dad",
+   "age": [
+    38,
+    46
+   ],
+   "voice": [
+    "en-US-GuyNeural",
+    "+5%",
+    "+0Hz"
+   ],
+   "names": [
+    "Dad"
+   ],
+   "look": {
+    "hair": [
+     "short",
+     "side"
+    ],
+    "mustache": [
+     null,
+     "@hair"
+    ],
+    "glasses": [
+     null,
+     "#222"
+    ],
+    "shirt": [
+     "#3a86ff",
+     "#2ec4b6",
+     "#6c584c",
+     "#ffffff"
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "grandma": {
+   "label": "grandma",
+   "age": [
+    70,
+    82
+   ],
+   "voice": [
+    "en-US-AriaNeural",
+    "-8%",
+    "-10Hz"
+   ],
+   "names": [
+    "Grandma",
+    "Grandma Rose",
+    "Nana"
+   ],
+   "hairColor": "#ececec",
+   "look": {
+    "hair": [
+     "bun",
+     "curly"
+    ],
+    "glasses": [
+     "#5a3a22",
+     null
+    ],
+    "blush": [
+     true
+    ],
+    "shirt": [
+     "#ef8fbb",
+     "#c9a7ff",
+     "#9fd8c0"
+    ],
+    "bowler": [
+     null,
+     "@shirt"
+    ],
+    "hatBand": [
+     "#c9497f"
+    ],
+    "lashes": [
+     true
+    ]
+   }
+  },
+  "grandpa": {
+   "label": "grandpa",
+   "age": [
+    72,
+    85
+   ],
+   "voice": [
+    "en-US-ChristopherNeural",
+    "-10%",
+    "-12Hz"
+   ],
+   "names": [
+    "Grandpa",
+    "Grandpa Joe",
+    "Pops"
+   ],
+   "hairColor": "#d8d8d8",
+   "look": {
+    "hair": [
+     "short",
+     "none"
+    ],
+    "mustache": [
+     "#d8d8d8"
+    ],
+    "glasses": [
+     null,
+     "#333"
+    ],
+    "shirt": [
+     "#9c6644",
+     "#6c584c",
+     "#3a5a40"
+    ],
+    "cap": [
+     null,
+     "#6c584c"
+    ]
+   }
+  },
+  "teacher": {
+   "label": "teacher",
+   "age": [
+    30,
+    50
+   ],
+   "voice": [
+    "en-US-MichelleNeural",
+    "+0%",
+    "+0Hz"
+   ],
+   "names": [
+    "Ms. Parker",
+    "Mr. Lee",
+    "Mrs. Gray",
+    "Mr. Brooks"
+   ],
+   "look": {
+    "hair": [
+     "bun",
+     "short"
+    ],
+    "glasses": [
+     "#222",
+     null
+    ],
+    "shirt": [
+     "#7b61ff",
+     "#3a5a40",
+     "#9c6644"
+    ],
+    "collar": [
+     true,
+     false
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "principal": {
+   "label": "school principal",
+   "age": [
+    50,
+    60
+   ],
+   "voice": [
+    "en-US-EricNeural",
+    "-5%",
+    "-5Hz"
+   ],
+   "names": [
+    "Principal Hart",
+    "Principal Moss"
+   ],
+   "look": {
+    "hair": [
+     "short",
+     "none"
+    ],
+    "glasses": [
+     "#111"
+    ],
+    "shirt": [
+     "#2b2d42"
+    ],
+    "belt": [
+     "#111"
+    ],
+    "mustache": [
+     null,
+     "@hair"
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "mayor": {
+   "label": "town mayor",
+   "age": [
+    55,
+    65
+   ],
+   "voice": [
+    "en-US-EricNeural",
+    "+0%",
+    "-15Hz"
+   ],
+   "names": [
+    "Mayor Bob",
+    "Mayor Higgins"
+   ],
+   "hairColor": "#8a8a8a",
+   "look": {
+    "hair": [
+     "short"
+    ],
+    "mustache": [
+     "#7a7a7a"
+    ],
+    "shirt": [
+     "#2b2d42"
+    ],
+    "pants": [
+     "#1f2133"
+    ],
+    "tophat": [
+     "#1b1b1b"
+    ],
+    "hatBand": [
+     "#c0392b"
+    ],
+    "belt": [
+     "#111"
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "police": {
+   "label": "police officer",
+   "age": [
+    30,
+    45
+   ],
+   "voice": [
+    "en-US-RogerNeural",
+    "+0%",
+    "-10Hz"
+   ],
+   "names": [
+    "Officer Dan",
+    "Officer Reyes",
+    "Officer Kim"
+   ],
+   "look": {
+    "hair": [
+     "short",
+     "bun"
+    ],
+    "shirt": [
+     "#1d3557"
+    ],
+    "pants": [
+     "#1d3557"
+    ],
+    "cap": [
+     "#14213d"
+    ],
+    "belt": [
+     "#111"
+    ]
+   }
+  },
+  "firefighter": {
+   "label": "firefighter",
+   "age": [
+    28,
+    45
+   ],
+   "voice": [
+    "en-US-GuyNeural",
+    "+5%",
+    "-10Hz"
+   ],
+   "names": [
+    "Chief Mike",
+    "Firefighter Sue"
+   ],
+   "look": {
+    "hair": [
+     "short"
+    ],
+    "shirt": [
+     "#ffb400"
+    ],
+    "pants": [
+     "#2b2d42"
+    ],
+    "cap": [
+     "#e71d36"
+    ],
+    "belt": [
+     "#ffd166"
+    ]
+   }
+  },
+  "doctor": {
+   "label": "doctor",
+   "age": [
+    35,
+    55
+   ],
+   "voice": [
+    "en-US-ChristopherNeural",
+    "+0%",
+    "+0Hz"
+   ],
+   "names": [
+    "Dr. Patel",
+    "Dr. Moore",
+    "Dr. Ana"
+   ],
+   "look": {
+    "hair": [
+     "short",
+     "bun"
+    ],
+    "glasses": [
+     null,
+     "#222"
+    ],
+    "shirt": [
+     "#ffffff"
+    ],
+    "collar": [
+     true
+    ],
+    "pants": [
+     "#495057"
+    ]
+   }
+  },
+  "nurse": {
+   "label": "nurse",
+   "age": [
+    25,
+    45
+   ],
+   "voice": [
+    "en-US-EmmaNeural",
+    "+0%",
+    "+0Hz"
+   ],
+   "names": [
+    "Nurse Joy",
+    "Nurse Kelly"
+   ],
+   "look": {
+    "hair": [
+     "bun",
+     "long"
+    ],
+    "shirt": [
+     "#2ec4b6"
+    ],
+    "pants": [
+     "#2ec4b6"
+    ],
+    "lashes": [
+     true
+    ]
+   }
+  },
+  "chef": {
+   "label": "chef / lunch lady",
+   "age": [
+    35,
+    60
+   ],
+   "voice": [
+    "en-GB-ThomasNeural",
+    "+0%",
+    "+0Hz"
+   ],
+   "names": [
+    "Chef Marco",
+    "Lunch Lady Pam"
+   ],
+   "look": {
+    "hair": [
+     "short",
+     "bun"
+    ],
+    "shirt": [
+     "#ffffff"
+    ],
+    "pants": [
+     "#2b2d42"
+    ],
+    "bowler": [
+     "#ffffff"
+    ],
+    "mustache": [
+     null,
+     "@hair"
+    ]
+   }
+  },
+  "mailman": {
+   "label": "mail carrier",
+   "age": [
+    30,
+    55
+   ],
+   "voice": [
+    "en-US-EricNeural",
+    "+8%",
+    "+10Hz"
+   ],
+   "names": [
+    "Mr. Postman",
+    "Gus"
+   ],
+   "look": {
+    "hair": [
+     "short"
+    ],
+    "shirt": [
+     "#3a86ff"
+    ],
+    "pants": [
+     "#1d3557"
+    ],
+    "cap": [
+     "#1d3557"
+    ],
+    "bag": [
+     "#9c6644"
+    ],
+    "sleeve": [
+     "short"
+    ]
+   }
+  },
+  "shopkeeper": {
+   "label": "corner-store owner",
+   "age": [
+    45,
+    65
+   ],
+   "voice": [
+    "en-GB-ThomasNeural",
+    "-5%",
+    "-5Hz"
+   ],
+   "names": [
+    "Mr. Kim",
+    "Mrs. Lopez",
+    "Old Sal"
+   ],
+   "look": {
+    "hair": [
+     "short",
+     "bun",
+     "none"
+    ],
+    "glasses": [
+     null,
+     "#333"
+    ],
+    "shirt": [
+     "#06d6a0",
+     "#ff8c42"
+    ],
+    "belt": [
+     "#7d4e35"
+    ]
+   }
+  },
+  "coach": {
+   "label": "sports coach",
+   "age": [
+    35,
+    50
+   ],
+   "voice": [
+    "en-US-GuyNeural",
+    "+10%",
+    "+10Hz"
+   ],
+   "names": [
+    "Coach Rick",
+    "Coach Val"
+   ],
+   "look": {
+    "hair": [
+     "short",
+     "none"
+    ],
+    "shirt": [
+     "#e71d36",
+     "#3a86ff"
+    ],
+    "sleeve": [
+     "short"
+    ],
+    "shorts": [
+     true
+    ],
+    "cap": [
+     "@shirt"
+    ]
+   }
+  },
+  "scientist": {
+   "label": "scientist / inventor",
+   "age": [
+    40,
+    70
+   ],
+   "voice": [
+    "en-GB-RyanNeural",
+    "+5%",
+    "-5Hz"
+   ],
+   "names": [
+    "Dr. Volt",
+    "Professor Pip"
+   ],
+   "hairColor": "#ececec",
+   "look": {
+    "hair": [
+     "messy"
+    ],
+    "glasses": [
+     "#111"
+    ],
+    "shirt": [
+     "#ffffff"
+    ],
+    "collar": [
+     true
+    ],
+    "pants": [
+     "#495057"
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "farmer": {
+   "label": "farmer",
+   "age": [
+    45,
+    70
+   ],
+   "voice": [
+    "en-US-RogerNeural",
+    "-5%",
+    "-15Hz"
+   ],
+   "names": [
+    "Farmer Ted",
+    "Farmer Ruth"
+   ],
+   "look": {
+    "hair": [
+     "short"
+    ],
+    "shirt": [
+     "#e71d36",
+     "#6c584c"
+    ],
+    "pants": [
+     "#1d3557"
+    ],
+    "bowler": [
+     "#d9b25f"
+    ],
+    "hatBand": [
+     "#7d4e35"
+    ]
+   }
+  },
+  "artist": {
+   "label": "artist / musician",
+   "age": [
+    20,
+    35
+   ],
+   "voice": [
+    "en-US-AndrewNeural",
+    "+0%",
+    "+0Hz"
+   ],
+   "names": [
+    "Remy",
+    "Skye",
+    "Jules"
+   ],
+   "look": {
+    "hair": [
+     "curly",
+     "long"
+    ],
+    "stripes": [
+     [
+      "#151515",
+      "#ffffff"
+     ],
+     [
+      "#7b61ff",
+      "#ffd166"
+     ]
+    ],
+    "bowler": [
+     null,
+     "@hair"
+    ],
+    "lashes": [
+     true
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "bus_driver": {
+   "label": "school bus driver",
+   "age": [
+    45,
+    65
+   ],
+   "voice": [
+    "en-US-GuyNeural",
+    "-5%",
+    "-10Hz"
+   ],
+   "names": [
+    "Mr. Ray",
+    "Miss Dot"
+   ],
+   "look": {
+    "hair": [
+     "short",
+     "bun"
+    ],
+    "shirt": [
+     "#ffb400"
+    ],
+    "pants": [
+     "#2b2d42"
+    ],
+    "cap": [
+     "#2b2d42"
+    ]
+   }
+  },
+  "librarian": {
+   "label": "librarian",
+   "age": [
+    50,
+    70
+   ],
+   "voice": [
+    "en-US-AriaNeural",
+    "-10%",
+    "-5Hz"
+   ],
+   "names": [
+    "Mrs. Quill",
+    "Mr. Page"
+   ],
+   "look": {
+    "hair": [
+     "bun",
+     "short"
+    ],
+    "glasses": [
+     "#5a3a22"
+    ],
+    "shirt": [
+     "#9c6644",
+     "#7d5a92"
+    ],
+    "collar": [
+     true
+    ],
+    "lashes": [
+     true
+    ]
+   }
+  },
+  "neighbor": {
+   "label": "next-door neighbor",
+   "age": [
+    30,
+    70
+   ],
+   "voice": [
+    "en-US-ChristopherNeural",
+    "+0%",
+    "+0Hz"
+   ],
+   "names": [
+    "Mr. Hollis",
+    "Mrs. Finch",
+    "Old Man Jenkins"
+   ],
+   "look": {
+    "hair": [
+     "short",
+     "none",
+     "bun"
+    ],
+    "glasses": [
+     null,
+     "#333"
+    ],
+    "mustache": [
+     null,
+     "@hair"
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  },
+  "skater": {
+   "label": "skater teen",
+   "age": [
+    14,
+    17
+   ],
+   "voice": [
+    "en-US-SteffanNeural",
+    "+15%",
+    "+20Hz"
+   ],
+   "names": [
+    "Zed",
+    "Rocco",
+    "Vee"
+   ],
+   "look": {
+    "hair": [
+     "messy",
+     "long",
+     "spiky"
+    ],
+    "cap": [
+     "@shirt",
+     null
+    ],
+    "shorts": [
+     true
+    ],
+    "sleeve": [
+     "short"
+    ],
+    "stripes": [
+     null,
+     [
+      "#151515",
+      "#e71d36"
+     ]
+    ],
+    "jacket": [
+     null,
+     null,
+     "@jacket"
+    ]
+   }
+  }
+ },
+ "voices": {
+  "ME": [
+   "en-US-BrianNeural",
+   "+20%",
+   "+35Hz"
+  ],
+  "narrator": [
+   "en-US-BrianNeural",
+   "+20%",
+   "+35Hz"
+  ],
+  "announcer": [
+   "en-US-AndrewNeural",
+   "+10%",
+   "-10Hz"
+  ],
+  "robot": [
+   "en-GB-SoniaNeural",
+   "-5%",
+   "-30Hz"
+  ],
+  "mystery": [
+   "en-US-RogerNeural",
+   "-15%",
+   "-35Hz"
+  ]
+ },
+ "irises": [
+  "#5a3418",
+  "#3d2412",
+  "#2f6fd6",
+  "#2e8b57",
+  "#6b4a2a",
+  "#1a1a1a"
+ ],
+ "jackets": [
+  "#2b2d42",
+  "#1d3557",
+  "#6c584c",
+  "#3a5a40",
+  "#e63946",
+  "#ffb400",
+  "#7d5a92"
+ ]
+}
