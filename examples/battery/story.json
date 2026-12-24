@@ -1,0 +1,33 @@
+{
+ "title": "In This Town, Everyone Has a Battery",
+ "output": "townlife_battery",
+ "look": "bright", "captions": "word", "captionStyle": "small",
+ "voice": "en-US-BrianNeural", "rate": "+20%", "pitch": "+35Hz",
+ "minDur": 1.7, "lead": 0.08, "tail": 0.22, "endHold": 1.6,
+ "lines": [
+  "In this town, everyone has a battery over their head. At zero percent, you fall asleep. Wherever you are.",
+  "Coffee gives you ten percent. A hug gives you twenty.",
+  "My dad hit zero at dinner. Face first in his soup.",
+  "I'm Ari. I'm always at a hundred.",
+  "But my grandma Rosa was always at five percent.",
+  "She lived alone. Nobody visited.",
+  "She said she was fine. Her battery said otherwise.",
+  "One day, I saw it blinking red. Two percent.",
+  "I sat with her. I didn't know what to do.",
+  "So I told her about my day. Every boring detail.",
+  "She laughed at the boring parts. Three percent. Four.",
+  "She showed me old photos. Ten percent.",
+  "She taught me her famous soup. Thirty.",
+  "Turns out, people don't charge on coffee. They charge on people.",
+  "So I visited every day after school.",
+  "Then I brought my friends.",
+  "Then the whole street came. We called it Grandma's Charging Station.",
+  "She hasn't dropped below eighty in a year.",
+  "Last week, I failed a test. I dropped to fifteen.",
+  "Then someone knocked on my door. Grandma. With soup.",
+  "One hundred percent."
+ ],
+ "highlights": ["battery", "zero percent", "fall asleep", "ten percent", "twenty", "soup", "a hundred", "five percent", "alone", "otherwise", "Two percent", "boring", "Four", "Ten percent", "Thirty", "charge on people", "friends", "Charging Station", "eighty", "fifteen", "Grandma", "One hundred percent"],
+ "sfx": [[0, 0.7, "thud"], [1, 0.4, "pop"], [1, 0.7, "sparkle"], [2, 0.6, "thud"], [7, 0.4, "scratch"], [10, 0.6, "pop"], [11, 0.6, "pop"], [12, 0.6, "sparkle"], [16, 0.6, "cheer"], [18, 0.6, "thud"], [20, 0.4, "sparkle"]],
+ "music": { "style": "nostalgic", "volume": 0.9 }
+}
