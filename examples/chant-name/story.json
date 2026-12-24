@@ -1,0 +1,140 @@
+{
+ "title": "In this town, when you do something amazing, everyone chants TOWN! TOWN! TOWN!",
+ "output": "townlife_chant_name",
+ "lines": [
+  "In this town, when you do something amazing, everyone chants the town chant.",
+  "Lily found the mayor's lost dog.",
+  "TOWN! TOWN! TOWN!",
+  "Grandpa Joe parked his car on the first try.",
+  "TOWN! TOWN! TOWN!",
+  "I'm Max. I'm twelve. My chants so far? Zero.",
+  "I landed a kickflip. Nobody looked.",
+  "I got a hundred on my math test. Silence.",
+  "Today the whole town came to the plaza for the big fair.",
+  "Then a little kid let go of his red balloon.",
+  "I jumped, caught the string, and landed right in the fountain.",
+  "Everyone just stared at me.",
+  "Then the little kid smiled and started the chant.",
+  "TOWN! TOWN! TOWN!",
+  "Totally worth getting wet."
+ ],
+ "speakers": [
+  "ME",
+  "ME",
+  "chant",
+  "ME",
+  "chant",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "ME",
+  "chant",
+  "ME"
+ ],
+ "chantBeat": 0.6,
+ "captions": "word",
+ "captionStyle": "small",
+ "look": "bright",
+ "minDur": 1.7,
+ "lead": 0.08,
+ "tail": 0.22,
+ "endHold": 1.6,
+ "highlights": [
+  "the town chant.",
+  "TOWN!",
+  "Zero.",
+  "fountain."
+ ],
+ "sfx": [
+  [
+   0,
+   0.1,
+   "whoosh"
+  ],
+  [
+   1,
+   0.6,
+   "ding"
+  ],
+  [
+   3,
+   0.7,
+   "pop"
+  ],
+  [
+   5,
+   0.85,
+   "fail"
+  ],
+  [
+   6,
+   0.5,
+   "slide"
+  ],
+  [
+   7,
+   0.6,
+   "rimshot"
+  ],
+  [
+   8,
+   0.2,
+   "cheer"
+  ],
+  [
+   9,
+   0.5,
+   "swish"
+  ],
+  [
+   10,
+   0.45,
+   "boing"
+  ],
+  [
+   10,
+   0.78,
+   "splash"
+  ],
+  [
+   11,
+   0.3,
+   "gasp"
+  ],
+  [
+   12,
+   0.5,
+   "riser"
+  ],
+  [
+   14,
+   0.4,
+   "chime"
+  ]
+ ],
+ "ambience": [
+  "street",
+  "park",
+  "park",
+  "street",
+  "street",
+  "street",
+  "street",
+  "class",
+  "crowd",
+  "crowd",
+  "crowd",
+  "crowd",
+  "crowd",
+  "crowd",
+  "crowd"
+ ],
+ "music": {
+  "style": "nostalgic",
+  "volume": 0.9
+ }
+}
